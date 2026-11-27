@@ -1,56 +1,60 @@
 {
-    "sections":[
+    "sections": [
         {
             "id": "top",
-            "link": "/#top", 
-            "text": "Home",  
+            "link": "/",
+            "text": "Home",
             "type": "placeholder"
-        }, 
-        {
-            "id": "banner", 
-            "link": "no", 
-            "type": "banner", 
-            "title": "Facilitation Skills Training Courses Ireland", 
-            "subtitle": "Contact us for all your Facilitation Skills training requirements", 
-            "background": "img/ground@-min.png",
-            "image": "svg/undraw_shared_workspace_re_3gsu.svg"
         },
         {
-            "id": "keywordtext",
-            "link": "/#keywordtext", 
-            "text": "About", 
-            "title": "About", 
-            "type": "keywordtext",
-            "image": "", 
-            "imagePosition": "right",
-            "content":{
-                "title": "To ensure that the group's objectives are met effectively...",
-                "text":[
-                    "The definition of facilitate is \"to make easy\" or \"ease a process.\" What a facilitator does is plan, guide and manage a group event to ensure that the group's objectives are met effectively, with clear thinking, good participation and full buy-in from everyone who is involved.",
-                    "To facilitate effectively, you must be objective. This doesn't mean you have to come from outside the organization or team, though. It simply means that, for the purposes of this group process, you will take a neutral stance. You step back from the detailed content and from your own personal views, and focus purely on the group process."
-                ] 
-                
+            "id": "banner",
+            "link": "no",
+            "type": "banner",
+            "title": "Facilitation Skills Training Courses Ireland",
+            "subtitle": "Practical, instructor-led training in-person at our Dublin, Cork and Limerick offices, at your premises nationwide or live online. Learn to plan and run productive meetings and workshops, manage group dynamics and guide every group to clear, agreed outcomes.",
+            "illustration": {
+                "src": "/img/undraw-scrum-board.svg?v=1",
+                "width": 800,
+                "height": 600
             }
         },
         {
-            "id": "summary",
-            "link": "/#summary", 
-            "text": "Why Attend?", 
-            "title": "Why Attend?", 
-            "type": "keywordtext",
-            "image": "", 
-            "imagePosition": "right",
-            "imageWidth": 300, 
-            "content":{
-
-                "title": "Why attend one of our Facilitation Skills courses?",
-                "text":[
-                    "Our Facilitation Skills training assists participants to be proactive, intentional and goal-oriented in group settings. We encourage them to help their teams to focus on the right problems, implement beneficial changes, and positively impact their organisation. The focus allows for a process awareness and interpersonal understanding.",
-                    "<a href=/courses>Our training sessions</a> are very practical with a focus on experiential, action-based learning to demonstrate and deliver the key principles required. "
-                ]
+            "id": "about",
+            "link": "/#about",
+            "text": "About",
+            "title": "About our Facilitation Skills courses",
+            "type": "text",
+            "content": [
+                "To facilitate is to make a process easier. A facilitator plans, guides and manages a group event so that the group meets its objectives, with clear thinking, good participation and full buy-in from everyone involved. That means taking a neutral stance: stepping back from the detail and from your own views, and focusing on how the group works together.",
+                "Our instructor-led <a href=/courses/>courses</a> help you keep a group focused on the right problems, agree on changes and see them through. They run from a one-day course in core facilitation techniques to two-day workshops for line managers, HR professionals, trainers and IT staff. Every course is practical and based on experiential, action-based learning, with plenty of time to practise in a small group."
+            ],
+            "illustration": {
+                "src": "/img/undraw-agreement.svg?v=1",
+                "width": 704,
+                "height": 800
             }
+        },
+        {
+            "id": "testimonials",
+            "link": "/#testimonials",
+            "text": "Testimonials",
+            "type": "quotes",
+            "title": "What our attendees say",
+            "content": {
+                "quotes": []
+            }
+        },
+        {
+            "id": "get-started",
+            "link": "no",
+            "type": "cta",
+            "title": "Find the right Facilitation Skills course for you",
+            "content": "From a one-day course in core facilitation techniques to two-day workshops for line managers, HR professionals, trainers and IT staff. See what each course covers, then book a date in Dublin, Cork or live online.",
+            "actions": [
+                { "text": "Browse courses", "link": "/courses/" },
+                { "text": "See course dates", "link": "/schedule/" }
+            ],
+            "note": "Training a team? We can run any course at your premises or online, on dates that suit you. <a href=\"#contact\">Contact us</a>"
         }
-         
-        
-    ] 
+    ]
 }
